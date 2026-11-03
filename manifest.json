@@ -1,0 +1,1289 @@
+{
+  "count": 214,
+  "files": [
+    {
+      "id": "epsilon",
+      "title": "EPSILON",
+      "file": "audio/epsilon.mp3",
+      "bytes": 2865636
+    },
+    {
+      "id": "flood",
+      "title": "FLOOD",
+      "file": "audio/flood.mp3",
+      "bytes": 3073778
+    },
+    {
+      "id": "party-halo",
+      "title": "PARTY HALO",
+      "file": "audio/party-halo.mp3",
+      "bytes": 2632832
+    },
+    {
+      "id": "amalek",
+      "title": "AMALEK",
+      "file": "audio/amalek.mp3",
+      "bytes": 2520400
+    },
+    {
+      "id": "starringer",
+      "title": "STARRINGER",
+      "file": "audio/starringer.mp3",
+      "bytes": 2963438
+    },
+    {
+      "id": "leviathan",
+      "title": "LEVIATHAN",
+      "file": "audio/leviathan.mp3",
+      "bytes": 2766579
+    },
+    {
+      "id": "nathan",
+      "title": "NATHAN",
+      "file": "audio/nathan.mp3",
+      "bytes": 2759474
+    },
+    {
+      "id": "seraph",
+      "title": "SERAPH",
+      "file": "audio/seraph.mp3",
+      "bytes": 2777446
+    },
+    {
+      "id": "sorrow",
+      "title": "SORROW",
+      "file": "audio/sorrow.mp3",
+      "bytes": 1908091
+    },
+    {
+      "id": "abomination",
+      "title": "ABOMINATION",
+      "file": "audio/abomination.mp3",
+      "bytes": 4186128
+    },
+    {
+      "id": "abyss",
+      "title": "ABYSS",
+      "file": "audio/abyss.mp3",
+      "bytes": 3394931
+    },
+    {
+      "id": "almighty",
+      "title": "ALMIGHTY",
+      "file": "audio/almighty.mp3",
+      "bytes": 3692727
+    },
+    {
+      "id": "andrew",
+      "title": "ANDREW",
+      "file": "audio/andrew.mp3",
+      "bytes": 3712789
+    },
+    {
+      "id": "apostate",
+      "title": "APOSTATE",
+      "file": "audio/apostate.mp3",
+      "bytes": 4230640
+    },
+    {
+      "id": "archangel",
+      "title": "ARCHANGEL",
+      "file": "audio/archangel.mp3",
+      "bytes": 3025037
+    },
+    {
+      "id": "armageddon",
+      "title": "ARMAGEDDON",
+      "file": "audio/armageddon.mp3",
+      "bytes": 2224436
+    },
+    {
+      "id": "ashes",
+      "title": "ASHES",
+      "file": "audio/ashes.mp3",
+      "bytes": 2204374
+    },
+    {
+      "id": "astaroth",
+      "title": "ASTAROTH",
+      "file": "audio/astaroth.mp3",
+      "bytes": 4137853
+    },
+    {
+      "id": "babylon",
+      "title": "BABYLON",
+      "file": "audio/babylon.mp3",
+      "bytes": 5335933
+    },
+    {
+      "id": "barabbas",
+      "title": "BARABBAS",
+      "file": "audio/barabbas.mp3",
+      "bytes": 4076411
+    },
+    {
+      "id": "beast",
+      "title": "BEAST",
+      "file": "audio/beast.mp3",
+      "bytes": 3764825
+    },
+    {
+      "id": "beatitude",
+      "title": "BEATITUDE",
+      "file": "audio/beatitude.mp3",
+      "bytes": 4238805
+    },
+    {
+      "id": "behemoth",
+      "title": "BEHEMOTH",
+      "file": "audio/behemoth.mp3",
+      "bytes": 2898396
+    },
+    {
+      "id": "brand",
+      "title": "BRAND",
+      "file": "audio/brand.mp3",
+      "bytes": 3414993
+    },
+    {
+      "id": "bread",
+      "title": "BREAD",
+      "file": "audio/bread.mp3",
+      "bytes": 4242552
+    },
+    {
+      "id": "cain",
+      "title": "CAIN",
+      "file": "audio/cain.mp3",
+      "bytes": 3505270
+    },
+    {
+      "id": "charity",
+      "title": "CHARITY",
+      "file": "audio/charity.mp3",
+      "bytes": 4280796
+    },
+    {
+      "id": "cherub",
+      "title": "CHERUB",
+      "file": "audio/cherub.mp3",
+      "bytes": 1900309
+    },
+    {
+      "id": "chosen",
+      "title": "CHOSEN",
+      "file": "audio/chosen.mp3",
+      "bytes": 3715924
+    },
+    {
+      "id": "dan",
+      "title": "DAN",
+      "file": "audio/dan.mp3",
+      "bytes": 4419976
+    },
+    {
+      "id": "dayspring",
+      "title": "DAYSPRING",
+      "file": "audio/dayspring.mp3",
+      "bytes": 2140427
+    },
+    {
+      "id": "deceiver",
+      "title": "DECEIVER",
+      "file": "audio/deceiver.mp3",
+      "bytes": 4527823
+    },
+    {
+      "id": "delilah",
+      "title": "DELILAH",
+      "file": "audio/delilah.mp3",
+      "bytes": 4102118
+    },
+    {
+      "id": "deluge",
+      "title": "DELUGE",
+      "file": "audio/deluge.mp3",
+      "bytes": 4144750
+    },
+    {
+      "id": "doom",
+      "title": "DOOM",
+      "file": "audio/doom.mp3",
+      "bytes": 3408724
+    },
+    {
+      "id": "drought",
+      "title": "DROUGHT",
+      "file": "audio/drought.mp3",
+      "bytes": 4959143
+    },
+    {
+      "id": "dungeon",
+      "title": "DUNGEON",
+      "file": "audio/dungeon.mp3",
+      "bytes": 5045659
+    },
+    {
+      "id": "eden",
+      "title": "EDEN",
+      "file": "audio/eden.mp3",
+      "bytes": 4048828
+    },
+    {
+      "id": "esther",
+      "title": "ESTHER",
+      "file": "audio/esther.mp3",
+      "bytes": 3962311
+    },
+    {
+      "id": "euphrates",
+      "title": "EUPHRATES",
+      "file": "audio/euphrates.mp3",
+      "bytes": 5499564
+    },
+    {
+      "id": "faith",
+      "title": "FAITH",
+      "file": "audio/faith.mp3",
+      "bytes": 4801155
+    },
+    {
+      "id": "firmament",
+      "title": "FIRMAMENT",
+      "file": "audio/firmament.mp3",
+      "bytes": 3052622
+    },
+    {
+      "id": "galilee",
+      "title": "GALILEE",
+      "file": "audio/galilee.mp3",
+      "bytes": 4216848
+    },
+    {
+      "id": "garden",
+      "title": "GARDEN",
+      "file": "audio/garden.mp3",
+      "bytes": 4529690
+    },
+    {
+      "id": "gehenna",
+      "title": "GEHENNA",
+      "file": "audio/gehenna.mp3",
+      "bytes": 2308446
+    },
+    {
+      "id": "glory",
+      "title": "GLORY",
+      "file": "audio/glory.mp3",
+      "bytes": 3898990
+    },
+    {
+      "id": "golgotha",
+      "title": "GOLGOTHA",
+      "file": "audio/golgotha.mp3",
+      "bytes": 4535960
+    },
+    {
+      "id": "gomorrah",
+      "title": "GOMORRAH",
+      "file": "audio/gomorrah.mp3",
+      "bytes": 4267630
+    },
+    {
+      "id": "goshen",
+      "title": "GOSHEN",
+      "file": "audio/goshen.mp3",
+      "bytes": 3623079
+    },
+    {
+      "id": "habakkuk",
+      "title": "HABAKKUK",
+      "file": "audio/habakkuk.mp3",
+      "bytes": 4450069
+    },
+    {
+      "id": "hailstorm",
+      "title": "HAILSTORM",
+      "file": "audio/hailstorm.mp3",
+      "bytes": 3978611
+    },
+    {
+      "id": "iniquity",
+      "title": "INIQUITY",
+      "file": "audio/iniquity.mp3",
+      "bytes": 4357909
+    },
+    {
+      "id": "isaiah",
+      "title": "ISAIAH",
+      "file": "audio/isaiah.mp3",
+      "bytes": 4189276
+    },
+    {
+      "id": "issachar",
+      "title": "ISSACHAR",
+      "file": "audio/issachar.mp3",
+      "bytes": 4121553
+    },
+    {
+      "id": "jesse",
+      "title": "JESSE",
+      "file": "audio/jesse.mp3",
+      "bytes": 4095849
+    },
+    {
+      "id": "judah",
+      "title": "JUDAH",
+      "file": "audio/judah.mp3",
+      "bytes": 4404927
+    },
+    {
+      "id": "lazarus",
+      "title": "LAZARUS",
+      "file": "audio/lazarus.mp3",
+      "bytes": 3961684
+    },
+    {
+      "id": "lion",
+      "title": "LION",
+      "file": "audio/lion.mp3",
+      "bytes": 3990523
+    },
+    {
+      "id": "livingwater",
+      "title": "LIVINGWATER",
+      "file": "audio/livingwater.mp3",
+      "bytes": 4928423
+    },
+    {
+      "id": "megiddo",
+      "title": "MEGIDDO",
+      "file": "audio/megiddo.mp3",
+      "bytes": 2513453
+    },
+    {
+      "id": "menorah",
+      "title": "MENORAH",
+      "file": "audio/menorah.mp3",
+      "bytes": 1479006
+    },
+    {
+      "id": "mercy",
+      "title": "MERCY",
+      "file": "audio/mercy.mp3",
+      "bytes": 3857612
+    },
+    {
+      "id": "methuselah",
+      "title": "METHUSELAH",
+      "file": "audio/methuselah.mp3",
+      "bytes": 3197445
+    },
+    {
+      "id": "midnight",
+      "title": "MIDNIGHT",
+      "file": "audio/midnight.mp3",
+      "bytes": 4461354
+    },
+    {
+      "id": "moab",
+      "title": "MOAB",
+      "file": "audio/moab.mp3",
+      "bytes": 4274526
+    },
+    {
+      "id": "moloch",
+      "title": "MOLOCH",
+      "file": "audio/moloch.mp3",
+      "bytes": 4155408
+    },
+    {
+      "id": "moriah",
+      "title": "MORIAH",
+      "file": "audio/moriah.mp3",
+      "bytes": 4212459
+    },
+    {
+      "id": "mourning",
+      "title": "MOURNING",
+      "file": "audio/mourning.mp3",
+      "bytes": 4110268
+    },
+    {
+      "id": "outcast",
+      "title": "OUTCAST",
+      "file": "audio/outcast.mp3",
+      "bytes": 2344182
+    },
+    {
+      "id": "palehorse",
+      "title": "PALEHORSE",
+      "file": "audio/palehorse.mp3",
+      "bytes": 5964753
+    },
+    {
+      "id": "peter",
+      "title": "PETER",
+      "file": "audio/peter.mp3",
+      "bytes": 4117791
+    },
+    {
+      "id": "plague",
+      "title": "PLAGUE",
+      "file": "audio/plague.mp3",
+      "bytes": 3973596
+    },
+    {
+      "id": "radiance",
+      "title": "RADIANCE",
+      "file": "audio/radiance.mp3",
+      "bytes": 1901563
+    },
+    {
+      "id": "rainbow",
+      "title": "RAINBOW",
+      "file": "audio/rainbow.mp3",
+      "bytes": 4188023
+    },
+    {
+      "id": "raven",
+      "title": "RAVEN",
+      "file": "audio/raven.mp3",
+      "bytes": 4456965
+    },
+    {
+      "id": "river",
+      "title": "RIVER",
+      "file": "audio/river.mp3",
+      "bytes": 5967888
+    },
+    {
+      "id": "sacrifice",
+      "title": "SACRIFICE",
+      "file": "audio/sacrifice.mp3",
+      "bytes": 3334745
+    },
+    {
+      "id": "samuel",
+      "title": "SAMUEL",
+      "file": "audio/samuel.mp3",
+      "bytes": 4029393
+    },
+    {
+      "id": "shadow",
+      "title": "SHADOW",
+      "file": "audio/shadow.mp3",
+      "bytes": 3700248
+    },
+    {
+      "id": "shalom",
+      "title": "SHALOM",
+      "file": "audio/shalom.mp3",
+      "bytes": 4982980
+    },
+    {
+      "id": "shekinah",
+      "title": "SHEKINAH",
+      "file": "audio/shekinah.mp3",
+      "bytes": 3960430
+    },
+    {
+      "id": "shroud",
+      "title": "SHROUD",
+      "file": "audio/shroud.mp3",
+      "bytes": 4028139
+    },
+    {
+      "id": "simeon",
+      "title": "SIMEON",
+      "file": "audio/simeon.mp3",
+      "bytes": 4260733
+    },
+    {
+      "id": "sovereign",
+      "title": "SOVEREIGN",
+      "file": "audio/sovereign.mp3",
+      "bytes": 4181739
+    },
+    {
+      "id": "spear",
+      "title": "SPEAR",
+      "file": "audio/spear.mp3",
+      "bytes": 4134092
+    },
+    {
+      "id": "sword",
+      "title": "SWORD",
+      "file": "audio/sword.mp3",
+      "bytes": 5964753
+    },
+    {
+      "id": "tartarus",
+      "title": "TARTARUS",
+      "file": "audio/tartarus.mp3",
+      "bytes": 4068890
+    },
+    {
+      "id": "thaddeus",
+      "title": "THADDEUS",
+      "file": "audio/thaddeus.mp3",
+      "bytes": 4016227
+    },
+    {
+      "id": "thunder",
+      "title": "THUNDER",
+      "file": "audio/thunder.mp3",
+      "bytes": 4609324
+    },
+    {
+      "id": "tribulation",
+      "title": "TRIBULATION",
+      "file": "audio/tribulation.mp3",
+      "bytes": 4465116
+    },
+    {
+      "id": "valley",
+      "title": "VALLEY",
+      "file": "audio/valley.mp3",
+      "bytes": 3984894
+    },
+    {
+      "id": "vengeance",
+      "title": "VENGEANCE",
+      "file": "audio/vengeance.mp3",
+      "bytes": 4255091
+    },
+    {
+      "id": "vials",
+      "title": "VIALS",
+      "file": "audio/vials.mp3",
+      "bytes": 4490820
+    },
+    {
+      "id": "wailing",
+      "title": "WAILING",
+      "file": "audio/wailing.mp3",
+      "bytes": 4201799
+    },
+    {
+      "id": "warfare",
+      "title": "WARFARE",
+      "file": "audio/warfare.mp3",
+      "bytes": 3994911
+    },
+    {
+      "id": "wellspring",
+      "title": "WELLSPRING",
+      "file": "audio/wellspring.mp3",
+      "bytes": 4379225
+    },
+    {
+      "id": "wilderness",
+      "title": "WILDERNESS",
+      "file": "audio/wilderness.mp3",
+      "bytes": 4541602
+    },
+    {
+      "id": "wormwood",
+      "title": "WORMWOOD",
+      "file": "audio/wormwood.mp3",
+      "bytes": 2403114
+    },
+    {
+      "id": "ezra",
+      "title": "EZRA",
+      "file": "audio/ezra.mp3",
+      "bytes": 3794291
+    },
+    {
+      "id": "olivebranch",
+      "title": "OLIVEBRANCH",
+      "file": "audio/olivebranch.mp3",
+      "bytes": 4327816
+    },
+    {
+      "id": "zealot",
+      "title": "ZEALOT",
+      "file": "audio/zealot.mp3",
+      "bytes": 4411824
+    },
+    {
+      "id": "assyria",
+      "title": "ASSYRIA",
+      "file": "audio/assyria.mp3",
+      "bytes": 4366686
+    },
+    {
+      "id": "bloodmoon",
+      "title": "BLOODMOON",
+      "file": "audio/bloodmoon.mp3",
+      "bytes": 4110266
+    },
+    {
+      "id": "cinder",
+      "title": "CINDER",
+      "file": "audio/cinder.mp3",
+      "bytes": 4139732
+    },
+    {
+      "id": "david",
+      "title": "DAVID",
+      "file": "audio/david.mp3",
+      "bytes": 4521538
+    },
+    {
+      "id": "firestorm",
+      "title": "FIRESTORM",
+      "file": "audio/firestorm.mp3",
+      "bytes": 4645045
+    },
+    {
+      "id": "leper",
+      "title": "LEPER",
+      "file": "audio/leper.mp3",
+      "bytes": 5724634
+    },
+    {
+      "id": "philistine",
+      "title": "PHILISTINE",
+      "file": "audio/philistine.mp3",
+      "bytes": 5392983
+    },
+    {
+      "id": "scourge",
+      "title": "SCOURGE",
+      "file": "audio/scourge.mp3",
+      "bytes": 4936571
+    },
+    {
+      "id": "serpent",
+      "title": "SERPENT",
+      "file": "audio/serpent.mp3",
+      "bytes": 7498243
+    },
+    {
+      "id": "grace",
+      "title": "GRACE",
+      "file": "audio/grace.mp3",
+      "bytes": 4463860
+    },
+    {
+      "id": "bethel",
+      "title": "BETHEL",
+      "file": "audio/bethel.mp3",
+      "bytes": 4354145
+    },
+    {
+      "id": "shem",
+      "title": "SHEM",
+      "file": "audio/shem.mp3",
+      "bytes": 4110893
+    },
+    {
+      "id": "perdition",
+      "title": "PERDITION",
+      "file": "audio/perdition.mp3",
+      "bytes": 3980492
+    },
+    {
+      "id": "chasm",
+      "title": "CHASM",
+      "file": "audio/chasm.mp3",
+      "bytes": 4143494
+    },
+    {
+      "id": "darkness",
+      "title": "DARKNESS",
+      "file": "audio/darkness.mp3",
+      "bytes": 3745388
+    },
+    {
+      "id": "elijah",
+      "title": "ELIJAH",
+      "file": "audio/elijah.mp3",
+      "bytes": 2194343
+    },
+    {
+      "id": "ephraim",
+      "title": "EPHRAIM",
+      "file": "audio/ephraim.mp3",
+      "bytes": 4489564
+    },
+    {
+      "id": "gravecloth",
+      "title": "GRAVECLOTH",
+      "file": "audio/gravecloth.mp3",
+      "bytes": 4463233
+    },
+    {
+      "id": "titus",
+      "title": "TITUS",
+      "file": "audio/titus.mp3",
+      "bytes": 2110331
+    },
+    {
+      "id": "wrath",
+      "title": "WRATH",
+      "file": "audio/wrath.mp3",
+      "bytes": 3736611
+    },
+    {
+      "id": "amos",
+      "title": "AMOS",
+      "file": "audio/amos.mp3",
+      "bytes": 3963562
+    },
+    {
+      "id": "anathema",
+      "title": "ANATHEMA",
+      "file": "audio/anathema.mp3",
+      "bytes": 3324712
+    },
+    {
+      "id": "curse",
+      "title": "CURSE",
+      "file": "audio/curse.mp3",
+      "bytes": 2337912
+    },
+    {
+      "id": "dust",
+      "title": "DUST",
+      "file": "audio/dust.mp3",
+      "bytes": 4941589
+    },
+    {
+      "id": "exile",
+      "title": "EXILE",
+      "file": "audio/exile.mp3",
+      "bytes": 1711598
+    },
+    {
+      "id": "hades",
+      "title": "HADES",
+      "file": "audio/hades.mp3",
+      "bytes": 3361506
+    },
+    {
+      "id": "hope",
+      "title": "HOPE",
+      "file": "audio/hope.mp3",
+      "bytes": 4020614
+    },
+    {
+      "id": "lament",
+      "title": "LAMENT",
+      "file": "audio/lament.mp3",
+      "bytes": 2391202
+    },
+    {
+      "id": "lilith",
+      "title": "LILITH",
+      "file": "audio/lilith.mp3",
+      "bytes": 3812470
+    },
+    {
+      "id": "nineveh",
+      "title": "NINEVEH",
+      "file": "audio/nineveh.mp3",
+      "bytes": 3457625
+    },
+    {
+      "id": "powers",
+      "title": "POWERS",
+      "file": "audio/powers.mp3",
+      "bytes": 3984253
+    },
+    {
+      "id": "priscilla",
+      "title": "PRISCILLA",
+      "file": "audio/priscilla.mp3",
+      "bytes": 3665767
+    },
+    {
+      "id": "shiloh",
+      "title": "SHILOH",
+      "file": "audio/shiloh.mp3",
+      "bytes": 3923438
+    },
+    {
+      "id": "zechariah",
+      "title": "ZECHARIAH",
+      "file": "audio/zechariah.mp3",
+      "bytes": 3589907
+    },
+    {
+      "id": "baal",
+      "title": "BAAL",
+      "file": "audio/baal.mp3",
+      "bytes": 4814318
+    },
+    {
+      "id": "asher",
+      "title": "ASHER",
+      "file": "audio/asher.mp3",
+      "bytes": 4177349
+    },
+    {
+      "id": "babel",
+      "title": "BABEL",
+      "file": "audio/babel.mp3",
+      "bytes": 2996823
+    },
+    {
+      "id": "blessed",
+      "title": "BLESSED",
+      "file": "audio/blessed.mp3",
+      "bytes": 3198697
+    },
+    {
+      "id": "brimstone",
+      "title": "BRIMSTONE",
+      "file": "audio/brimstone.mp3",
+      "bytes": 1847017
+    },
+    {
+      "id": "carmel",
+      "title": "CARMEL",
+      "file": "audio/carmel.mp3",
+      "bytes": 2571133
+    },
+    {
+      "id": "jubilee",
+      "title": "JUBILEE",
+      "file": "audio/jubilee.mp3",
+      "bytes": 7001708
+    },
+    {
+      "id": "israel",
+      "title": "ISRAEL",
+      "file": "audio/israel.mp3",
+      "bytes": 5173554
+    },
+    {
+      "id": "jehovah",
+      "title": "JEHOVAH",
+      "file": "audio/jehovah.mp3",
+      "bytes": 6078856
+    },
+    {
+      "id": "ruth",
+      "title": "RUTH",
+      "file": "audio/ruth.mp3",
+      "bytes": 2251393
+    },
+    {
+      "id": "widow",
+      "title": "WIDOW",
+      "file": "audio/widow.mp3",
+      "bytes": 5522132
+    },
+    {
+      "id": "adder",
+      "title": "ADDER",
+      "file": "audio/adder.mp3",
+      "bytes": 5441257
+    },
+    {
+      "id": "furnace",
+      "title": "FURNACE",
+      "file": "audio/furnace.mp3",
+      "bytes": 3122211
+    },
+    {
+      "id": "thorns",
+      "title": "THORNS",
+      "file": "audio/thorns.mp3",
+      "bytes": 4772314
+    },
+    {
+      "id": "abraham",
+      "title": "ABRAHAM",
+      "file": "audio/abraham.mp3",
+      "bytes": 3718442
+    },
+    {
+      "id": "drybones",
+      "title": "DRYBONES",
+      "file": "audio/drybones.mp3",
+      "bytes": 3341641
+    },
+    {
+      "id": "gnashing",
+      "title": "GNASHING",
+      "file": "audio/gnashing.mp3",
+      "bytes": 3956668
+    },
+    {
+      "id": "infinite",
+      "title": "INFINITE",
+      "file": "audio/infinite.mp3",
+      "bytes": 3514047
+    },
+    {
+      "id": "matthew",
+      "title": "MATTHEW",
+      "file": "audio/matthew.mp3",
+      "bytes": 4093341
+    },
+    {
+      "id": "naphtali",
+      "title": "NAPHTALI",
+      "file": "audio/naphtali.mp3",
+      "bytes": 3503391
+    },
+    {
+      "id": "rebekah",
+      "title": "REBEKAH",
+      "file": "audio/rebekah.mp3",
+      "bytes": 2486497
+    },
+    {
+      "id": "sarah",
+      "title": "SARAH",
+      "file": "audio/sarah.mp3",
+      "bytes": 3050740
+    },
+    {
+      "id": "tomb",
+      "title": "TOMB",
+      "file": "audio/tomb.mp3",
+      "bytes": 4735324
+    },
+    {
+      "id": "sepulchre",
+      "title": "SEPULCHRE",
+      "file": "audio/sepulchre.mp3",
+      "bytes": 6396085
+    },
+    {
+      "id": "apollos",
+      "title": "APOLLOS",
+      "file": "audio/apollos.mp3",
+      "bytes": 3891465
+    },
+    {
+      "id": "famine",
+      "title": "FAMINE",
+      "file": "audio/famine.mp3",
+      "bytes": 1648278
+    },
+    {
+      "id": "lampstand",
+      "title": "LAMPSTAND",
+      "file": "audio/lampstand.mp3",
+      "bytes": 2654514
+    },
+    {
+      "id": "jericho",
+      "title": "JERICHO",
+      "file": "audio/jericho.mp3",
+      "bytes": 4192395
+    },
+    {
+      "id": "jordan",
+      "title": "JORDAN",
+      "file": "audio/jordan.mp3",
+      "bytes": 4134090
+    },
+    {
+      "id": "legion",
+      "title": "LEGION",
+      "file": "audio/legion.mp3",
+      "bytes": 5387340
+    },
+    {
+      "id": "locust",
+      "title": "LOCUST",
+      "file": "audio/locust.mp3",
+      "bytes": 4314021
+    },
+    {
+      "id": "requiem",
+      "title": "REQUIEM",
+      "file": "audio/requiem.mp3",
+      "bytes": 3771719
+    },
+    {
+      "id": "thomas",
+      "title": "THOMAS",
+      "file": "audio/thomas.mp3",
+      "bytes": 4250076
+    },
+    {
+      "id": "morningstar",
+      "title": "MORNINGSTAR",
+      "file": "audio/morningstar.mp3",
+      "bytes": 3851340
+    },
+    {
+      "id": "nativity",
+      "title": "NATIVITY",
+      "file": "audio/nativity.mp3",
+      "bytes": 4149136
+    },
+    {
+      "id": "chariot",
+      "title": "CHARIOT",
+      "file": "audio/chariot.mp3",
+      "bytes": 2462044
+    },
+    {
+      "id": "cherubim",
+      "title": "CHERUBIM",
+      "file": "audio/cherubim.mp3",
+      "bytes": 3047605
+    },
+    {
+      "id": "timothy",
+      "title": "TIMOTHY",
+      "file": "audio/timothy.mp3",
+      "bytes": 5845635
+    },
+    {
+      "id": "nephilim",
+      "title": "NEPHILIM",
+      "file": "audio/nephilim.mp3",
+      "bytes": 4406808
+    },
+    {
+      "id": "lucifer",
+      "title": "LUCIFER",
+      "file": "audio/lucifer.mp3",
+      "bytes": 3359194
+    },
+    {
+      "id": "prophet",
+      "title": "PROPHET",
+      "file": "audio/prophet.mp3",
+      "bytes": 3859491
+    },
+    {
+      "id": "whirlwind",
+      "title": "WHIRLWIND",
+      "file": "audio/whirlwind.mp3",
+      "bytes": 3025035
+    },
+    {
+      "id": "gad",
+      "title": "GAD",
+      "file": "audio/gad.mp3",
+      "bytes": 4508374
+    },
+    {
+      "id": "covenantal",
+      "title": "COVENANTAL",
+      "file": "audio/covenantal.mp3",
+      "bytes": 3757302
+    },
+    {
+      "id": "crucible",
+      "title": "CRUCIBLE",
+      "file": "audio/crucible.mp3",
+      "bytes": 5882622
+    },
+    {
+      "id": "dagon",
+      "title": "DAGON",
+      "file": "audio/dagon.mp3",
+      "bytes": 2117855
+    },
+    {
+      "id": "daniel",
+      "title": "DANIEL",
+      "file": "audio/daniel.mp3",
+      "bytes": 2008140
+    },
+    {
+      "id": "desolation",
+      "title": "DESOLATION",
+      "file": "audio/desolation.mp3",
+      "bytes": 1680251
+    },
+    {
+      "id": "elohim",
+      "title": "ELOHIM",
+      "file": "audio/elohim.mp3",
+      "bytes": 2104062
+    },
+    {
+      "id": "hellfire",
+      "title": "HELLFIRE",
+      "file": "audio/hellfire.mp3",
+      "bytes": 3293992
+    },
+    {
+      "id": "isaac",
+      "title": "ISAAC",
+      "file": "audio/isaac.mp3",
+      "bytes": 4355401
+    },
+    {
+      "id": "luminary",
+      "title": "LUMINARY",
+      "file": "audio/luminary.mp3",
+      "bytes": 3805574
+    },
+    {
+      "id": "nathanael",
+      "title": "NATHANAEL",
+      "file": "audio/nathanael.mp3",
+      "bytes": 5890772
+    },
+    {
+      "id": "nicodemus",
+      "title": "NICODEMUS",
+      "file": "audio/nicodemus.mp3",
+      "bytes": 7744630
+    },
+    {
+      "id": "omega",
+      "title": "OMEGA",
+      "file": "audio/omega.mp3",
+      "bytes": 2936637
+    },
+    {
+      "id": "sinai",
+      "title": "SINAI",
+      "file": "audio/sinai.mp3",
+      "bytes": 4311458
+    },
+    {
+      "id": "zacchaeus",
+      "title": "ZACCHAEUS",
+      "file": "audio/zacchaeus.mp3",
+      "bytes": 3609344
+    },
+    {
+      "id": "alpha",
+      "title": "ALPHA",
+      "file": "audio/alpha.mp3",
+      "bytes": 5540314
+    },
+    {
+      "id": "blasphemy",
+      "title": "BLASPHEMY",
+      "file": "audio/blasphemy.mp3",
+      "bytes": 4073906
+    },
+    {
+      "id": "boaz",
+      "title": "BOAZ",
+      "file": "audio/boaz.mp3",
+      "bytes": 1563014
+    },
+    {
+      "id": "bones",
+      "title": "BONES",
+      "file": "audio/bones.mp3",
+      "bytes": 5873218
+    },
+    {
+      "id": "captivity",
+      "title": "CAPTIVITY",
+      "file": "audio/captivity.mp3",
+      "bytes": 4046320
+    },
+    {
+      "id": "grail",
+      "title": "GRAIL",
+      "file": "audio/grail.mp3",
+      "bytes": 8418824
+    },
+    {
+      "id": "heaven",
+      "title": "HEAVEN",
+      "file": "audio/heaven.mp3",
+      "bytes": 6036222
+    },
+    {
+      "id": "oil",
+      "title": "OIL",
+      "file": "audio/oil.mp3",
+      "bytes": 4190514
+    },
+    {
+      "id": "pestilence",
+      "title": "PESTILENCE",
+      "file": "audio/pestilence.mp3",
+      "bytes": 4409316
+    },
+    {
+      "id": "pilate",
+      "title": "PILATE",
+      "file": "audio/pilate.mp3",
+      "bytes": 4658840
+    },
+    {
+      "id": "samaria",
+      "title": "SAMARIA",
+      "file": "audio/samaria.mp3",
+      "bytes": 6160983
+    },
+    {
+      "id": "yoke",
+      "title": "YOKE",
+      "file": "audio/yoke.mp3",
+      "bytes": 2429445
+    },
+    {
+      "id": "azazel",
+      "title": "AZAZEL",
+      "file": "audio/azazel.mp3",
+      "bytes": 4839398
+    },
+    {
+      "id": "balm",
+      "title": "BALM",
+      "file": "audio/balm.mp3",
+      "bytes": 5151225
+    },
+    {
+      "id": "betrayal",
+      "title": "BETRAYAL",
+      "file": "audio/betrayal.mp3",
+      "bytes": 3697742
+    },
+    {
+      "id": "bondage",
+      "title": "BONDAGE",
+      "file": "audio/bondage.mp3",
+      "bytes": 3852610
+    },
+    {
+      "id": "dragon",
+      "title": "DRAGON",
+      "file": "audio/dragon.mp3",
+      "bytes": 4168587
+    },
+    {
+      "id": "elshaddai",
+      "title": "ELSHADDAI",
+      "file": "audio/elshaddai.mp3",
+      "bytes": 4982981
+    },
+    {
+      "id": "enoch",
+      "title": "ENOCH",
+      "file": "audio/enoch.mp3",
+      "bytes": 4262612
+    },
+    {
+      "id": "herod",
+      "title": "HEROD",
+      "file": "audio/herod.mp3",
+      "bytes": 4409959
+    },
+    {
+      "id": "philemon",
+      "title": "PHILEMON",
+      "file": "audio/philemon.mp3",
+      "bytes": 4350400
+    },
+    {
+      "id": "zebulun",
+      "title": "ZEBULUN",
+      "file": "audio/zebulun.mp3",
+      "bytes": 1985804
+    }
+  ]
+}
