@@ -1,5 +1,5 @@
 {
-  "count": 214,
+  "count": 213,
   "files": [
     {
       "id": "epsilon",
@@ -1254,12 +1254,6 @@
       "title": "DRAGON",
       "file": "audio/dragon.mp3",
       "bytes": 4168587
-    },
-    {
-      "id": "elshaddai",
-      "title": "ELSHADDAI",
-      "file": "audio/elshaddai.mp3",
-      "bytes": 4982981
     },
     {
       "id": "enoch",
